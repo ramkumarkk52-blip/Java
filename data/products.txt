@@ -1,0 +1,5 @@
+# type,id,name,price,quantity,extra
+electronics,E1,Smartphone,399.99,1,24
+electronics,E2,Laptop,899.99,1,12
+grocery,G1,Milk,2.99,1,2026-01-01
+grocery,G2,Eggs,3.49,1,2025-12-01
